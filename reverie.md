@@ -1,0 +1,1 @@
+There's a philosophy diss about George Eliot and mathematics that argues that it was, to use the vulgar terminology, a form of self-care.
