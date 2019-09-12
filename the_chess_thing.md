@@ -1,0 +1,1 @@
+it's unavoidable to cite 1997,the first time when a [machine](machine) defeated a reigning world champion,but the idea that from that day forth machines definitively outperformed humans should not be assumed. kasparov was not in peak form and 
